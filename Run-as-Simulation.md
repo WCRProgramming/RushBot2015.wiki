@@ -1,6 +1,7 @@
 ## Running the Robot as a Simulation
 
 1. There is already a great guide here for this: http://wpilib.screenstepslive.com/s/4485/m/23353
+
 **Note: This only works with Ubuntu 14.04**
 
 Don't do this unless you have a gaming computer, and am comfortable with installing Linux. 
