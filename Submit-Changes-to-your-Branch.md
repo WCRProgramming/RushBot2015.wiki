@@ -1,6 +1,7 @@
 ## Submitting changes to your branch
 
-1. Make sure your chagnes are saved
+1. Make sure your chagnes are saved.
+
 Note Unsaved files have an asterisk next to their name.
 ![Unsaved FIle](http://i.imgur.com/NmTsUNi.jpg)
 
