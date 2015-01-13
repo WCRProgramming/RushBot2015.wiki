@@ -1,10 +1,10 @@
 ## Cloning the Repository
 
-1. Select File > Import and select "Projects form Git"
+1. Select File > Import and select "**Projects form Git**"
 ![Step 1](http://i.imgur.com/JxzoZmx.jpg)
 Click **Next**
 
-2. Select "Clone URl"
+2. Select "**Clone URl**"
 ![Step 2](http://i.imgur.com/kUuOfZJ.jpg)
 Click **Next*
 
@@ -21,7 +21,7 @@ Click **Next**
 ![Step 5](http://i.imgur.com/zUhrj6i.jpg)
 Click **Next**
 
-6. Make sure **"Import existing projects"** is selected in this window
+6. Make sure "**Import existing projects**" is selected in this window
 ![Step 6](http://i.imgur.com/a1PT14D.jpg)
 Click **Next**
 
